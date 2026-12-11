@@ -1,4 +1,4 @@
-import { flagState } from "../flag-probe";
+import { flagState } from '../flag-probe';
 import pageTitle from 'ember-page-title/helpers/page-title';
 import WelcomePage from 'ember-welcome-page/components/welcome-page';
 

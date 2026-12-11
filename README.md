@@ -14,14 +14,14 @@ The page shows "classic features dropped". To see "classic features present", re
 In a classic app, `ember-auto-import` bundles `ember-source` with webpack. `ember-cli-build.js` gives webpack the flag:
 
 ```js
-const webpack = require('webpack');
+const webpack = require("webpack");
 
 const app = new EmberApp(defaults, {
   autoImport: {
     webpack: {
       plugins: [
         new webpack.DefinePlugin({
-          'import.meta.env.UNSTABLE_EMBER_DROP_CLASSIC_FEATURES': 'true',
+          "import.meta.env.UNSTABLE_EMBER_DROP_CLASSIC_FEATURES": "true",
         }),
       ],
     },
